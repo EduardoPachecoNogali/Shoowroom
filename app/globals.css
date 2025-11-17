@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to premium color palette: cream, gold, dark charcoal */
+  --background: #f5f1e8; /* Cream background */
+  --foreground: #1a1a1a; /* Very dark gray text */
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #d4af37; /* Premium gold */
+  --primary-foreground: #1a1a1a;
+  --secondary: #2c3e50; /* Dark charcoal */
+  --secondary-foreground: #f5f1e8;
+  --muted: #e8e4dc;
+  --muted-foreground: #6b7280;
+  --accent: #d4af37; /* Gold accent */
+  --accent-foreground: #1a1a1a;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #d1ccc0;
+  --input: #d1ccc0;
+  --ring: #d4af37;
+  --chart-1: #d4af37;
+  --chart-2: #2c3e50;
+  --chart-3: #8b7355;
+  --chart-4: #c9a961;
+  --chart-5: #3e5266;
+  --radius: 0.75rem;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #f5f1e8;
+  --sidebar-primary: #d4af37;
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: #2c3e50;
+  --sidebar-accent-foreground: #f5f1e8;
+  --sidebar-border: #2c3e50;
+  --sidebar-ring: #d4af37;
+}
+
+.dark {
+  /* Dark mode with premium colors */
+  --background: #1a1a1a; /* Very dark gray */
+  --foreground: #f5f1e8; /* Cream text */
+  --card: #2c3e50; /* Dark charcoal cards */
+  --card-foreground: #f5f1e8;
+  --popover: #2c3e50;
+  --popover-foreground: #f5f1e8;
+  --primary: #d4af37; /* Gold primary */
+  --primary-foreground: #1a1a1a;
+  --secondary: #3e5266;
+  --secondary-foreground: #f5f1e8;
+  --muted: #2c3e50;
+  --muted-foreground: #9ca3af;
+  --accent: #d4af37;
+  --accent-foreground: #1a1a1a;
+  --destructive: #ef4444;
+  --destructive-foreground: #f5f1e8;
+  --border: #3e5266;
+  --input: #3e5266;
+  --ring: #d4af37;
+  --chart-1: #d4af37;
+  --chart-2: #c9a961;
+  --chart-3: #8b7355;
+  --chart-4: #f5f1e8;
+  --chart-5: #3e5266;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #f5f1e8;
+  --sidebar-primary: #d4af37;
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: #2c3e50;
+  --sidebar-accent-foreground: #f5f1e8;
+  --sidebar-border: #2c3e50;
+  --sidebar-ring: #d4af37;
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
